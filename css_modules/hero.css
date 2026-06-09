@@ -1,0 +1,109 @@
+.hero {
+    position: relative;
+    padding-top: clamp(4rem, 2.48rem + 7.58vw, 10.0625rem);
+    padding-left: 215px;
+    /* min-height: 620px; */
+    height: clamp(27.125rem, 24.38rem + 18.40vw, 70rem);
+}
+
+.promo {
+    position: relative;
+    padding-top: clamp(0rem, -0.94rem + 4.69vw, 3.75rem);
+    z-index: 2;
+    gap: clamp(2.75rem, 2.34rem + 2.03vw, 4.375rem);
+    display: flex;
+    flex-direction: column;
+}
+
+.promo__title {
+    font-size: clamp(1.25rem, 0.266rem + 2.625vw, 2.625rem);
+    margin-bottom: clamp(1.25rem, 1.09rem + 0.78vw, 1.875rem);
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 8%;
+    width: max-content;
+}
+
+.promo__text {
+    font-size: clamp(0.813rem, 0.32rem + 1.313vw, 1.5rem);
+
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 8%;
+    width: max-content;
+}
+
+.promo__image {
+    position: absolute;
+    top: 3.5vw;
+    right: 13.5vw;
+    z-index: 1;
+
+}
+
+.promo__image img {
+    width: 616px;
+    max-width: 616px;
+    min-width: 316px;
+    height: auto;
+    width: clamp(316px, 11.23rem + 36.36vw, 616px);
+}
+
+.button {
+    border-radius: 30px;
+    font-size: 0.7rem;
+    letter-spacing: 0;
+    background-color: transparent;
+    border: 0;
+}
+
+.promo__button {
+    background-color: var(--color-button);
+    box-shadow: 0px 3px 48px 0px var(--color-button);
+    color: rgba(255, 255, 255, 1);
+    width: clamp(10.625rem, 9.77rem + 3.64vw, 12.5rem);
+    height: clamp(2.8125rem, 2.53rem + 1.21vw, 3.4375rem);
+}
+
+
+
+@media (max-width: 320px) {
+    .hero {
+        display: flex;
+        /* padding-top: 3.5vh; */
+        padding-left: 0;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+        min-height: 450px;
+    }
+
+    .promo__title {
+        font-weight: 700;
+        line-height: 100%;
+        letter-spacing: 9%;
+
+    }
+
+    .promo__text {
+        font-weight: 500;
+        line-height: 100%;
+        letter-spacing: 9%;
+
+    }
+
+    .button {
+        width: 10.6rem;
+        height: 2.7rem;
+    }
+
+    .promo__image {
+        top: 27.6%;
+        left: 33.6vw;
+    }
+
+    .promo__image img {
+        width: 316px;
+    }
+}

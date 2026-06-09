@@ -1,0 +1,16 @@
+.env
+config.private.json
+node_modules/
+vendor/
+*.log
+.eslintcache
+.sass-cache/
+dist/
+build/
+out/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*

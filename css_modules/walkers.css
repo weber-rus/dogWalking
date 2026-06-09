@@ -1,0 +1,306 @@
+.walkers {
+
+    padding: clamp(2.5rem, 1.875rem + 3.125vw, 5rem) clamp(1rem, -2.38rem + 14.42vw, 8.4375rem) 0;
+
+    position: relative;
+
+}
+
+.walkers__title {
+
+    text-align: center;
+
+    margin-bottom: clamp(2.5rem, 2.094rem + 2.031vw, 4.125rem);
+
+    font-size: clamp(1.125rem, 0.906rem + 1.094vw, 2rem);
+
+    font-weight: 700;
+
+    line-height: 100%;
+
+    letter-spacing: 8%;
+
+}
+
+.walkers__content {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+
+
+}
+
+.walkers__cards {
+
+    display: flex;
+
+    gap: 30px;
+
+    flex: 1;
+
+    overflow-x: hidden;
+
+    overflow-y: visible;
+
+    scrollbar-width: none;
+    height: clamp(23.125rem, 22.344rem + 3.906vw, 26.25rem);
+
+}
+
+.walkers__cards::-webkit-scrollbar {
+
+    display: none;
+
+}
+
+.walker-card {
+
+    flex: 0 0 calc((100% - 60px) / 3);
+
+    width: clamp(18rem, 15.67rem + 9.94vw, 23.125rem);
+
+    height: clamp(21.625rem, 20.938rem + 3.438vw, 24.375rem);
+
+    box-sizing: border-box;
+
+    background: #fff;
+
+    border: 1px solid var(--color-button);
+
+    border-radius: 30px;
+
+    position: relative;
+
+    padding:
+
+        clamp(1.875rem, 1.719rem + 0.781vw, 2.5rem) clamp(1.563rem, 1.484rem + 0.391vw, 1.875rem) 40px;
+
+}
+
+.walkers__arrow {
+
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    border: none;
+
+    background-color: transparent;
+
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+
+
+}
+
+.walkers__arrow:hover svg path {
+    transition: background-color 0.5s ease;
+    fill: #7BDCE0;
+}
+
+.walkers__arrow img {
+    position: absolute;
+    z-index: 2;
+}
+
+
+.walker-card__header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: clamp(0.938rem, 0.781rem + 0.781vw, 1.563rem);
+
+    margin-bottom: clamp(1.25rem, 1.172rem + 0.391vw, 1.563rem);
+
+}
+
+.walker-card__avatar {
+
+    width: clamp(4.5rem, 4.172rem + 1.641vw, 5.813rem);
+
+    height: clamp(4.5rem, 4.172rem + 1.641vw, 5.813rem);
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+}
+
+.walker-card__info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+}
+
+.walker-card__name {
+
+    font-weight: 700;
+
+    font-size: clamp(1rem, 0.938rem + 0.313vw, 1.25rem);
+
+}
+
+.walker-card__age {
+    font-size: clamp(0.813rem, 0.766rem + 0.234vw, 1rem);
+    font-family: 'Calibri', sans-serif;
+    font-style: normal;
+    letter-spacing: 0;
+}
+
+.walker-card__description {
+
+    font-family: "Calibri", sans-serif;
+
+    font-weight: 400;
+
+    /* font-size: clamp(0.75rem, 0.72rem + 0.16vw, 0.875rem); */
+    font-size: 14px;
+    line-height: 160%;
+
+    letter-spacing: 9%;
+
+    color: var(--color-font);
+
+}
+
+.walker-card__button {
+
+    position: absolute;
+
+    left: 50%;
+
+    bottom: -7%;
+
+    transform: translateX(-50%);
+
+    width: clamp(9.75rem, 9.063rem + 3.438vw, 12.5rem);
+
+    height: clamp(2.625rem, 2.422rem + 1.016vw, 3.438rem);
+
+    border: 1px solid var(--color-button);
+
+    border-radius: 40px;
+
+    background-color: #fff;
+
+    cursor: pointer;
+
+    z-index: 10;
+    transition: background-color 0.3s ease;
+
+}
+
+.walker-card__button:hover {
+    background-color: #7BDCE0;
+}
+
+.walker-card__button:active {
+    background-color: #7BDCE0;
+}
+
+.lines__decor {
+
+    background-image: url("../images/lines-decor.svg");
+
+    background-repeat: round;
+
+    background-size: cover;
+
+    max-width: 1600px;
+
+    height: 160px;
+    margin-top: clamp(2.5rem, 2.266rem + 1.172vw, 3.438rem);
+
+}
+
+.walkers__pagination {
+
+    display: none;
+
+}
+
+@media (max-width: 320px) {
+
+
+    .walkers__content {
+        display: block;
+    }
+
+    .walkers__arrow {
+        display: none;
+    }
+
+    .walkers__cards {
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        display: flex;
+        gap: 16px;
+
+        scroll-snap-type: x mandatory;
+
+        scrollbar-width: none;
+    }
+
+    .walker-card__description {
+        line-height: 140%;
+
+        font-weight: 400;
+        letter-spacing: 3%;
+
+    }
+
+    .walkers__cards::-webkit-scrollbar {
+        display: none;
+    }
+
+    .walker-card {
+        flex: 0 0 100%;
+        scroll-snap-align: center;
+    }
+
+    .walkers__pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        margin-top: 38px;
+    }
+
+    .walkers__dot {
+        min-width: 5px;
+        min-height: 5px;
+        padding: 0;
+        border: none;
+        border-radius: 50%;
+        background: var(--color-font);
+    }
+
+    .walkers__dot_active {
+        width: 15px;
+        height: 5px;
+
+        border-radius: 20px;
+        background: var(--color-button);
+    }
+
+    .lines__decor {
+        height: 60px;
+        margin-bottom: 0.6rem;
+    }
+}

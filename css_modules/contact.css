@@ -1,0 +1,144 @@
+.contact {
+    display: flex;
+    min-height: max-content;
+    align-items: center;
+    gap: 2%;
+    padding-top: 2.5rem;
+    padding-left: 6.9rem;
+}
+
+.contact__description {
+    background-image: url('../images/contactKontur.svg');
+    background-size: cover;
+    background-position: center;
+    height: max-content;
+    width: 28rem;
+    height: 28rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(0.6875rem, 0.47rem + 1.09vw, 1.5625rem);
+}
+
+.contact__title {
+    font-family: var(--font-main);
+    font-weight: 700;
+    font-style: Bold;
+    font-size: clamp(1.125rem, 0.91rem + 1.09vw, 2rem);
+    line-height: 100%;
+    letter-spacing: 8%;
+    padding-left: 4%;
+
+}
+
+.contact__text {
+    width: clamp(14.1875rem, 13.31rem + 4.38vw, 17.6875rem);
+    font-family: 'Calibri', sans-serif;
+    font-weight: 400;
+    font-size: clamp(0.875rem, 0.81rem + 0.31vw, 1.125rem);
+
+    line-height: 150%;
+    letter-spacing: 0%;
+    letter-spacing: 0.5%;
+    margin-left: 12%;
+
+
+}
+
+.contact__form {
+    display: flex;
+    gap: clamp(1.25rem, 1.09rem + 0.78vw, 1.875rem);
+    margin-top: 4.5rem;
+    font-size: clamp(0.875rem, 0.84rem + 0.16vw, 1rem);
+}
+
+.contact__form input {
+    border: 2px solid;
+    border-color: var(--color-button);
+    border-radius: 30px;
+    background-color: transparent;
+    height: clamp(2.8125rem, 2.66rem + 0.78vw, 3.4375rem);
+    padding-left: 20px;
+}
+
+#name__client {
+    width: 15rem;
+}
+
+#tel__client {
+    width: 18.9rem;
+}
+
+#button__form {
+
+
+    width: clamp(10.625rem, 10.16rem + 2.34vw, 12.5rem);
+
+    height: clamp(2.625rem, 2.422rem + 1.016vw, 3.438rem);
+
+    border: 1px solid var(--color-button);
+
+    border-radius: 40px;
+
+    background-color: #7BDCE0;
+
+    cursor: pointer;
+    font-size: 12px;
+    text-align: center;
+    padding: 0;
+    color: white;
+
+}
+
+@media (max-width: 320px) {
+    .contact {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 4.1rem 1rem 0;
+        gap: 2.5rem;
+
+    }
+
+    .contact__description {
+        background-image: none;
+        width: clamp(14.1875rem, 10.70rem + 17.42vw, 28.125rem);
+        height: 100%;
+    }
+
+    .contact__title {
+        padding: 0;
+    }
+
+    .contact__text {
+
+        font-weight: 500;
+        letter-spacing: 1%;
+        text-align: center;
+        text-indent: -8px;
+        padding: 0;
+        margin: 0;
+
+    }
+
+    .contact__form {
+        flex-direction: column;
+        margin-top: 0;
+        align-items: center;
+        width: 100%;
+
+    }
+
+    #name__client {
+        width: 100%;
+    }
+
+    #tel__client {
+        width: 100%;
+    }
+
+    #button__form {
+        margin-top: 1.3rem;
+    }
+}

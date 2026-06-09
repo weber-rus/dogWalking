@@ -1,0 +1,38 @@
+@import './reset.css';
+@import './header.css';
+@import './hero.css';
+@import './services.css';
+@import './walkers.css';
+@import './review.css';
+@import './contact.css';
+@import './footer.css';
+
+@font-face {
+    font-family: 'Quicksand';
+    src: url('../fonts/Quicksand/static/Quicksand-Medium.ttf') format('truetype');
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --font-main: 'Quicksand', sans-serif;
+    --color-font: rgba(75, 81, 105, 1);
+    --color-design: rgba(164, 87, 255, 1);
+    --color-button: rgba(123, 220, 224, 1);
+}
+
+html {
+
+    min-width: 320px;
+
+}
+
+body {
+    min-width: 320px;
+}
+
+.main {
+    max-width: 1600px;
+    margin: 0 auto;
+    font-family: var(--font-main);
+}

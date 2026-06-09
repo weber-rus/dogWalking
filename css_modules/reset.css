@@ -1,0 +1,84 @@
+/* 1. Включаем правильную модель box-sizing для всех элементов */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Убираем внешние отступы у основных элементов */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+/* 3. Убираем внутренние отступы и маркеры у списков (только если они используются как меню) */
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+/* 4. Настраиваем базовое поведение страницы */
+html {
+  /* Плавный скролл при клике на якоря */
+  scroll-behavior: smooth;
+  /* Убираем раздувание шрифтов на мобильных */
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+/* 5. Настройки для body */
+body {
+  min-height: 100vh;
+  /* Растягиваем на всю высоту экрана */
+  line-height: 1.5;
+  /* Комфортная для чтения высота строки */
+  -webkit-font-smoothing: antialiased;
+  /* Сглаживание шрифтов */
+}
+
+/* 6. Упрощаем работу с изображениями и медиа-элементами */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 7. Формы и кнопки должны наследовать шрифты от родителя */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* 8. Очищаем оформление у ссылок */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 9. Перенос длинных слов, чтобы они не ломали верстку */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
