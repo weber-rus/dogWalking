@@ -44,8 +44,10 @@
     position: absolute;
     z-index: 1;
 
-    bottom: 4%;
+    /* bottom: 4%;
     right: -2.5%;
+    bottom: 10px;
+    right: -5px; */
 
     width: 66px;
     height: 67px;
@@ -55,6 +57,19 @@
     display: flex;
     align-items: center;
     justify-content: center;
+}
+.services__card:nth-child(1) .price {
+    bottom: 4%;
+    right: -2.5%;
+}
+.services__card:nth-child(2) .price {
+    bottom: 4%;
+    right: 3%;
+}
+
+.services__card:nth-child(3) .price {
+    bottom: 4%;
+    right: 1%;
 }
 
 .price__div {
@@ -66,9 +81,11 @@
     color: #fff;
 }
 
+
 .hours {
     font-family: 'Calibri', sans-serif;
-    font-size: 16px;
+    font-size: 14px;
+    font-weight: 400;
 }
 
 .description {
